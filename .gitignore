@@ -3,3 +3,5 @@
 a.out
 build/
 .vscode/
+dir1/testapp
+dir1/outfile
