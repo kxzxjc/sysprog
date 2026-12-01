@@ -8,8 +8,6 @@ int main(int argc,char*argv[]){
         printf("Usage: %s <filename>\n",argv[0]);
         return 1;
     }
-    
-    int ret=0;
     int fdint,fdout;
     /*打开输入输出文件*/
     fdint=open(argv[1],O_RDONLY);
@@ -51,10 +49,10 @@ int main(int argc,char*argv[]){
             p+=w;
             left-=w;//c语言块作用域
         }
-        close(fdout);
-        close(fdint);
-        exit(0);
+
     }
-    
+    close(fdout);
+    close(fdint);
+    exit(0);
     
 }
